@@ -1,0 +1,124 @@
+{
+  "skill_description": "XXD Panel 476｜Offset-Pastel Tremble Line: keeps the photo above and redraws its subject and objects on pure white as a naive line drawing with companion motifs. Trembling, broken black monoline, open interiors and offset flat fills let most of the subject stay white, lit by spilling pastel patches and occasional white accent lines, in high-key low-contrast hues from the photo. One small centred cluster on a central axis leaves wide margins, far more empty space than drawing and no extra decoration. A short arched journal title sits above in the same black pen, naming an object, action or place, no sentimental lines; any language, Chinese in simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-476 or asks for trembling lines, offset pastel fills or naive picture-book art from a photo.",
+  "short_description": "颤线错色：把照片主体收成纯白底上的颤抖黑线简笔，用错位淡彩点亮，上方拱排手账短标题",
+  "zh-CN": {
+    "name": "颤线错色",
+    "tagline": "把照片主体收成纯白底上的颤抖黑线简笔，用错位淡彩点亮，上方拱排手账短标题。",
+    "look": "上半留着原照片的真实摄影风貌，里面的主体、物件和环境都还是拍摄时的样子。下半在纯白底色上做成极简稚拙的线描插画：照片里的主体与物件提炼成简笔造型和呼应小物，用颤抖断续的黑墨单线勾勒，内廓大面积留空、让主体借白底显形，只用错位平涂的局部浅色块溢边点亮，偶尔勾出反白细线；色相随照片走，锁定在弱对比、洁净通透的高调粉彩基调里，轻盈、明朗而俏皮。整组图文沿中轴对称定重心，靠微偏的呼应小物取得均衡，收成只占下半中央的小簇，四周页边距宽、图文不碰画边，元素之间疏朗留隙，空白明显多于图文，空白处不添任何装饰。主体正上方沿微拱弧线排着像手账随手记一样的短标题，取照片里的具体物件、动作或地点，不写感悟；文字不限语种，用到中文时一律用简体，出自同一支黑笔，笔画随照片情绪松散起落，透出温柔治愈的童稚绘本气息。",
+    "traits": [
+      "颤抖断续黑墨单线",
+      "内廓留空与错位平涂",
+      "高调粉彩溢边点亮",
+      "中央小簇与大片纯白",
+      "微拱弧线手账短标题"
+    ],
+    "good": [
+      "轮廓清楚、带小物件的单个人或宠物：花田里赏花的人、微笑的柯基、窗台上打盹的猫",
+      "造型好认的日常物件、食物和花束：复古小电视、手持冰淇淋甜筒、玻璃瓶里的郁金香",
+      "干净明亮的小房子或街角一景：山坡上的白色小教堂、彩色排屋街、带阳台的小窗",
+      "温馨整洁的室内一角：铺着浅色床品的卧室、摆着台灯和茶杯的书桌"
+    ],
+    "poor": [
+      "想填满浓重实色、画暗调深色或强对比光影的需求，这里锁定纯白底和弱对比高调粉彩",
+      "想把插画铺满下半画面、出血到画边，或在空白处加边框、贴纸和花纹装饰的需求",
+      "想写抒情感悟、长段文案或换彩色粗体字的需求，上方只用同支黑笔排一行微拱短标题",
+      "人群拥挤、杂物叠满或远景细碎难辨的照片，提炼成简笔小簇后会丢掉原本看点"
+    ]
+  },
+  "en": {
+    "name": "Offset-Pastel Tremble Line",
+    "tagline": "Turns your photo into trembling black outlines on white, lit by offset pastel patches and an arched title.",
+    "look": "The upper half keeps the photograph as it was taken, with its subject, objects and setting intact. The lower half becomes a minimalist naive line drawing on pure white: the photo's subject and objects are distilled into simple outlines paired with small companion motifs, traced in trembling, slightly broken black ink monoline with uncoloured interiors so most of the subject emerges through the white ground, lit only by localized flat pastel patches spilling slightly past the outlines and occasional crisp white accent lines; hues follow the photo in a high-key, low-contrast, clean translucent pastel tone that feels light, bright and playful. Visual weight sits on a central symmetrical axis while small motifs subtly offset the balance, gathering the drawing and lettering into a small cluster in the middle of the lower half, with wide margins all around, nothing touching the edges, airy spacing between elements, far more empty space than drawing, and nothing decorative added to the blank areas. Directly above the subject along a gentle upward arch sits a short journal-jotting title drawn from a concrete object, action or place in the photo without sentimental lines; text may be in any language, with Chinese in simplified characters when used, written with the same black pen in loose, buoyant strokes responsive to the photo's mood, leaving a gentle, soothing childlike picture-book feel.",
+    "traits": [
+      "Trembling broken black monoline",
+      "Uncoloured interiors, offset flat fills",
+      "High-key pastel spills",
+      "Small centred cluster, wide white space",
+      "Gently arched journal title"
+    ],
+    "good": [
+      "A single person or pet with a clear shape and small cues: someone among flowers, a smiling corgi, a cat curled by a window",
+      "Everyday objects, treats and flowers with recognisable forms: a retro mini TV, a hand holding an ice cream cone, tulips in a glass vase",
+      "Bright small buildings or neat street corners: a white chapel on a green hill, pastel terrace houses, a balcony window",
+      "Tidy, cosy interior corners: a bed with soft floral bedding, a desk with a lamp and teacup"
+    ],
+    "poor": [
+      "Requests for heavy solid fills, dark moody tones or high-contrast shading, since the lower half stays pure white with low-contrast high-key pastel",
+      "Requests to fill the lower half edge to edge, bleed off the sides, or add borders, stickers or ornaments in the blank space",
+      "Requests for sentimental captions, long paragraphs or colourful bold typography, since only one arched short title sits above in the same black pen",
+      "Crowded scenes, cluttered piles or tiny distant details, whose interest is lost when distilled into a small simple cluster"
+    ]
+  },
+  "ja": {
+    "name": "ずれ淡彩の震え線",
+    "tagline": "写真の主体を純白に震える黒線の簡筆へまとめ、ずらした淡彩と弧の短い見出しを添えます。",
+    "look": "上半分は元の写真のまま、写っている主体や小物、周囲の空気を残します。下半分は純白の地に描く極簡で稚拙な線描の挿絵で、写真の主体と物を簡筆の形と響き合う小さなモチーフへまとめ、わずかに震えて途切れる黒いインクの単線でなぞり、内側は塗らずに白地から浮かび上がらせつつ、線の外へ少しはみ出すずれた平塗りの淡彩で部分的に明るくし、時折細い白線を引き、色合いは写真に沿いながらコントラストの弱い澄んだ高調の淡彩に抑えて軽やかで明るく遊び心のある印象にします。重心を中軸の左右対称に置きながら小さなモチーフを少しずらして釣り合わせ、絵と文字を下半分の真ん中の小さなまとまりに収め、周囲に広い余白をとって端には触れず、要素のあいだもゆったり空け、空白が絵や文字より明らかに広く、空いたところに飾りは足しません。主体の真上にはゆるやかな上向きの弧に沿って手帖の走り書きのような短い見出しを置き、写真にある具体的な物・動作・場所だけを採って感想は書かず、言語は自由で中国語を使うときは簡体字のみ、同じ黒ペンで写真の気分に合わせてのびやかに揺れる筆致で書き、やさしく穏やかな絵本の佇まいにまとめます。",
+    "traits": [
+      "震えて途切れる黒の単線",
+      "内側を空けたずれ平塗り",
+      "はみ出す高調の淡彩",
+      "中央の小さなまとまりと広い純白",
+      "ゆるやかな弧の手帖見出し"
+    ],
+    "good": [
+      "輪郭が分かりやすく小さな手がかりがある人や動物：花畑の人、笑うコーギー、窓辺の猫",
+      "形の見分けがつきやすい日用品・食べ物・花：レトロな小型テレビ、手にしたソフトクリーム、花瓶のチューリップ",
+      "明るくすっきりした小さな建物や街角：丘の上の白い礼拝堂、淡い色の連棟住宅、窓辺のバルコニー",
+      "整った穏やかな室内のひと隅：花柄の寝具を敷いたベッド、ランプとカップを置いた机"
+    ],
+    "poor": [
+      "べったり濃い塗りや暗い色調、強い明暗をつけたい場合（純白の地に弱コントラストの高調な淡彩で固定されます）",
+      "下半分いっぱいに描きたい、端まで裁ち落としたい、余白に枠や飾り模様を入れたい場合",
+      "感想や長い文章、色つきの太い見出しを入れたい場合（同じ黒ペンで弧を描く短い見出しだけです）",
+      "人混み、物がぎっしり重なる画面、遠くて細かい要素が主役の写真（簡筆の小さなまとまりにすると見どころが抜けます）"
+    ]
+  },
+  "ko": {
+    "name": "어긋난 담채 떨림선",
+    "tagline": "사진 속 주체를 순백 바탕의 떨리는 검은 간필선으로 옮기고, 어긋난 담채와 둥근 호 모양 짧은 제목을 얹습니다.",
+    "look": "위쪽은 원래 사진 그대로라서 담긴 주체와 사물, 주변 분위기가 촬영할 때 모습으로 남습니다. 아래쪽은 순백 바탕 위에 그리는 극도로 간결하고 천진한 선묘 삽화로, 사진 속 주체와 사물을 간필 형태와 호응하는 작은 소품으로 간추려 떨리고 군데군데 끊어지는 검은 잉크 단일선으로 따고, 안쪽은 비워 두어 주체 대부분이 흰 바탕을 통해 드러나게 하며, 선 바깥으로 살짝 삐져나온 어긋난 평칠 색면으로만 군데군데 밝히고 간혹 가는 흰 선을 더하며, 색상은 사진을 따르되 대비가 약하고 맑은 높은 키의 파스텔 톤으로 고정해 가볍고 밝으며 장난스러운 느낌을 냅니다. 무게중심은 가운데 축에 좌우 대칭으로 잡되 작은 소품을 살짝 비껴 놓아 균형을 맞추고, 그림과 글자 전체를 아래쪽 한가운데의 작은 무리로 모아 둘레에 넉넉한 여백을 두고 가장자리에 닿지 않게 하며, 요소 사이를 성글게 띄워 빈칸이 그림과 글자보다 훨씬 많고 빈곳에는 어떤 장식도 더하지 않습니다. 주체 바로 위에는 완만하게 위로 굽은 호를 따라 다이어리에 툭 적은 듯한 짧은 제목을 올리되 사진 속 구체적인 사물이나 동작, 장소만 따고 감상은 쓰지 않으며, 언어는 자유이고 중국어를 쓸 때는 간체만 쓰며, 같은 검은 펜으로 사진의 기분에 따라 느슨하게 오르내리는 필치로 적어 부드럽고 편안한 동화책 정취를 이룹니다.",
+    "traits": [
+      "떨리고 끊어지는 검은 단일선",
+      "안쪽 비움과 어긋난 평칠",
+      "선 밖으로 번진 밝은 담채",
+      "한가운데 작은 무리와 넓은 순백",
+      "완만한 호 모양 다이어리 제목"
+    ],
+    "good": [
+      "윤곽이 분명하고 작은 단서가 있는 사람이나 반려동물: 꽃밭 속 사람, 웃는 코기, 창가의 고양이",
+      "모양이 잘 읽히는 일상 소품과 음식, 꽃: 레트로 소형 텔레비전, 손에 든 아이스크림 콘, 유리병의 튤립",
+      "밝고 단정한 작은 건물이나 골목 풍경: 언덕 위 하얀 예배당, 파스텔 연립주택 거리, 발코니 창가",
+      "정돈된 포근한 실내 한쪽: 꽃무늬 침구가 놓인 침대, 스탠드와 찻잔이 있는 책상"
+    ],
+    "poor": [
+      "진하게 꽉 채운 색이나 어두운 톤, 강한 명암을 원하는 경우(순백 바탕에 대비가 약한 밝은 파스텔 톤으로 고정됩니다)",
+      "아래쪽을 가득 채우거나 가장자리까지 넘기거나, 빈칸에 테두리·스티커·무늬를 넣고 싶은 경우",
+      "감상문이나 긴 문장, 색을 넣은 굵은 글자를 쓰고 싶은 경우(같은 검은 펜으로 호를 따라 적은 짧은 제목만 들어갑니다)",
+      "인파가 몰리거나 물건이 빽빽하게 겹친 장면, 멀고 자잘한 세부만 많은 사진(간필 작은 무리로 간추리면 볼거리가 사라집니다)"
+    ]
+  },
+  "ar": {
+    "name": "الخط المرتعش بباستيل مزاح",
+    "tagline": "يحوّل صورتك إلى رسم مبسط بخط أسود مرتعش على بياض خالص، تضيئه لمسات باستيل مزاحة وعنوان مقوس قصير.",
+    "look": "يبقى النصف العلوي الصورة الفوتوغرافية كما التُقطت، بما فيها من عنصر وأشياء ومحيط. يتحول النصف السفلي إلى رسم خطي بسيط وساذج على أرضية بيضاء خالصة: تُختزل عناصر الصورة وأشياؤها إلى أشكال خطية مبسطة مع رموز صغيرة مرافقة، تُرسم بخط حبر أسود مفرد مرتعش ومتقطع قليلاً، مع ترك الداخل بلا تلوين ليبرز معظم الشكل من بياض الأرضية، وتُضيئه فقط بقع باستيل مسطحة ومزاحة تتجاوز الخطوط قليلاً مع خطوط بيضاء رفيعة أحياناً؛ وتُستمد الدرجات اللونية من الصورة ضمن باستيل فاتح عالي الإضاءة وضعيف التباين ونظيف وشفاف، ينقل إحساساً خفيفاً ومشرقاً ومرحاً. يرتكز الثقل البصري على محور تناظر وسطي بينما تحدث الرموز الصغيرة إزاحة خفيفة تحقق التوازن، فتتجمع الرسوم والكتابة في كتلة صغيرة وسط النصف السفلي، مع هوامش واسعة من كل جانب ومن دون أن يلامس شيء الحواف، وبمسافات رحبة بين العناصر، وفراغ أوسع بوضوح من الرسم والكتابة، بلا أي زخرف يُضاف إلى المساحة الفارغة. وفوق العنصر مباشرة على قوس صاعد لطيف يمتد عنوان قصير يشبه تدوينة يومية، مأخوذ من شيء محدد أو فعل أو مكان في الصورة من دون عبارات وجدانية؛ ويجوز النص بأي لغة، وتُكتب الصينية بالأحرف المبسطة عند استعمالها، بالقلم الأسود نفسه وبضربات حرة مرنة تستجيب لمزاج الصورة، لتمنح جمالية كتاب أطفال رقيقة ومهدئة.",
+    "traits": [
+      "خط حبر أسود مرتعش ومتقطع",
+      "داخل غير ملون وملء مسطح مزاح",
+      "بقع باستيل فاتحة تتجاوز الخطوط",
+      "كتلة وسطية صغيرة وبياض واسع",
+      "عنوان يومية قصير على قوس لطيف"
+    ],
+    "good": [
+      "شخص واحد أو حيوان أليف بشكل واضح وتفاصيل بسيطة: شخص وسط حقل أزهار، كلب كورجي مبتسم، قطة عند نافذة",
+      "أغراض يومية وأطعمة وزهور ذات هيئة معروفة: تلفاز قديم صغير، يد تحمل مثلجات، توليب في مزهرية زجاجية",
+      "مبانٍ صغيرة مشرقة أو زوايا شوارع مرتبة: كنيسة بيضاء على تل أخضر، صف بيوت بألوان باستيل، شرفة نافذة",
+      "ركن داخلي هادئ ومرتب: سرير بمفارش زهرية ناعمة، مكتب عليه مصباح وفنجان شاي"
+    ],
+    "poor": [
+      "طلب ألوان مشبعة ثقيلة أو درجات داكنة أو تظليل عالي التباين، إذ يبقى النصف السفلي على بياض خالص وبباستيل فاتح ضعيف التباين",
+      "طلب ملء النصف السفلي حتى الحواف، أو مد الرسم خارج الإطار، أو إضافة إطارات وملصقات وزخارف في الفراغ",
+      "طلب عبارات وجدانية أو فقرات طويلة أو خط عريض ملون، إذ يقتصر النص على عنوان قصير مقوس فوق العنصر بالقلم الأسود نفسه",
+      "مشاهد مزدحمة بالناس أو فوضى مكدسة أو تفاصيل بعيدة دقيقة، إذ يفقدها الاختزال إلى كتلة بسيطة صغيرة جاذبيتها"
+    ]
+  }
+}
