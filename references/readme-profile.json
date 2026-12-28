@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 476｜Offset-Pastel Tremble Line: keeps the photo above and redraws its subject and objects on pure white as a naive line drawing with companion motifs. Trembling, broken black monoline, open interiors and offset flat fills let most of the subject stay white, lit by spilling pastel patches and occasional white accent lines, in high-key low-contrast hues from the photo. One small centred cluster on a central axis leaves wide margins, far more empty space than drawing and no extra decoration. A short arched journal title sits above in the same black pen, naming an object, action or place, no sentimental lines; any language, Chinese in simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-476 or asks for trembling lines, offset pastel fills or naive picture-book art from a photo.",
-  "short_description": "颤线错色：把照片主体收成纯白底上的颤抖黑线简笔，用错位淡彩点亮，上方拱排手账短标题",
+  "short_description": "拱形手写字·错位平涂·小圆镜背面：把照片主体收成纯白底上的颤抖黑线简笔，用错位淡彩点亮，上方拱排手账短标题",
   "zh-CN": {
-    "name": "颤线错色",
+    "name": "拱形手写字·错位平涂·小圆镜背面",
+    "old_name": "颤线错色",
+    "open": "满屏浓重的实景，到了下半张，全收成白底正中的一小簇淡彩简笔画，头顶还弯弯拱着一行黑笔手写字。",
+    "points": [
+      {
+        "title": "给小兔配上嚼草声",
+        "text": "垂耳白兔那张，小兔正低头咬着橘黄的草叶，头顶拱着一行韩文「풀잎 냠냠」，意思是吧唧嚼草叶。字顺着动作给画面补出了响动，这只白兔看着真像在动嘴。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "裙摆边多出个小家伙",
+        "text": "海边撑伞那张，白裙脚边突然冒出一颗浅粉贝壳，原图的海草滩上压根没有它。端庄的礼服背影和卡通贝壳凑到一块，一个正经，一个孩子气，空空的海边一下有了伴。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "标题别横着摆成一行，顺着主角的头顶弯一点，像给它撑了把小伞。字和画挨成一家，四周空得再多也不散。画一碗热汤面也行，「小心烫」三个字拱在碗口上，比画热气还管用。",
+    "trick_prompt": "纯白底极简简笔插画，颤抖断续黑墨单线勾勒，高调粉彩错位平涂、局部溢边，主体大部借白底显形；图文收在画面中央一小块，上方微拱排手写短标题。",
+    "when": "宠物打盹、啃草，或者海边散步、花园看书这些日常照片。就算原图背景暗沉又杂乱，收成白底上的一小簇也照样清爽。",
     "tagline": "把照片主体收成纯白底上的颤抖黑线简笔，用错位淡彩点亮，上方拱排手账短标题。",
     "look": "上半留着原照片的真实摄影风貌，里面的主体、物件和环境都还是拍摄时的样子。下半在纯白底色上做成极简稚拙的线描插画：照片里的主体与物件提炼成简笔造型和呼应小物，用颤抖断续的黑墨单线勾勒，内廓大面积留空、让主体借白底显形，只用错位平涂的局部浅色块溢边点亮，偶尔勾出反白细线；色相随照片走，锁定在弱对比、洁净通透的高调粉彩基调里，轻盈、明朗而俏皮。整组图文沿中轴对称定重心，靠微偏的呼应小物取得均衡，收成只占下半中央的小簇，四周页边距宽、图文不碰画边，元素之间疏朗留隙，空白明显多于图文，空白处不添任何装饰。主体正上方沿微拱弧线排着像手账随手记一样的短标题，取照片里的具体物件、动作或地点，不写感悟；文字不限语种，用到中文时一律用简体，出自同一支黑笔，笔画随照片情绪松散起落，透出温柔治愈的童稚绘本气息。",
     "traits": [

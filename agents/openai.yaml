@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 476"
-  short_description: "颤线错色：把照片主体收成纯白底上的颤抖黑线简笔，用错位淡彩点亮，上方拱排手账短标题"
+  short_description: "拱形手写字·错位平涂·小圆镜背面：把照片主体收成纯白底上的颤抖黑线简笔，用错位淡彩点亮，上方拱排手账短标题"
   default_prompt: "Use $xxd-panel-476 to turn my photo into Offset-Pastel Tremble Line artwork."
