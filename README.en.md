@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 476｜Offset-Pastel Tremble Line
+# XXD Panel 476｜Arched Handwriting · Offset Flat Fills · Pocket Mirror Back
 
 **Turns your photo into trembling black outlines on white, lit by offset pastel patches and an arched title.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A rich, full-bleed photo fills the top half. Below it, the whole scene shrinks into a tiny cluster of pastel-filled line art right in the centre of a pure white page, topped with a gentle arch of black handwriting.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="A chewing sound overhead"><br><sub>04 · White bunny in a garden</sub><br><strong>A chewing sound overhead</strong><br>In the white lop-eared rabbit shot, the bunny has its head down biting an orange-yellow blade of grass. Arched above it is the Korean phrase “풀잎 냠냠”, meaning something like “munching on grass.” Echoing the action, the words supply the sound, so the rabbit actually looks like its mouth is moving.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="A little guest by the hem"><br><sub>02 · Seaside figure holding an umbrella</sub><br><strong>A little guest by the hem</strong><br>In the shot of someone holding a parasol on the beach, a pale pink seashell pops up beside the hem of the white dress, even though there is no shell anywhere on the seaweed-strewn shore in the original. Pairing the dignified back view of a formal dress with a cartoon shell puts something serious right next to something childlike. Suddenly, the empty beach feels like it has company.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Don't set the title in a straight horizontal line. Curve it gently over the main subject's head, like a little umbrella. That keeps the words and the drawing together as one unit, so they don't drift apart even with tons of empty space around them. Try it on a bowl of hot soup noodles too: arching “Careful, hot” over the rim works better than drawing steam.
+
+Copy this line:
+
+> Minimalist naive line-drawing illustration on a pure white ground, drawn with trembling, slightly broken black-ink monoline strokes, with high-key pastel offset flat fills spilling slightly past the outlines, most of the subject left as bare white paper; gather the graphic-and-text cluster into a small patch in the centre of the frame, with a short handwritten title set along a gentle upward arch directly above.
+
+**When to use it:** Everyday shots like pets napping or nibbling grass, seaside walks, or reading in the garden. Even if the original background is dark and cluttered, shrinking the scene into one small cluster on pure white keeps everything clean and fresh.
+
+**Formerly:** Offset-Pastel Tremble Line<br>**Keywords:** Trembling broken black monoline · Uncoloured interiors, offset flat fills · High-key pastel spills · Small centred cluster, wide white space · Gently arched journal title
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 476 prompt.
 
-- **What it looks like:** The upper half keeps the photograph as it was taken, with its subject, objects and setting intact. The lower half becomes a minimalist naive line drawing on pure white: the photo's subject and objects are distilled into simple outlines paired with small companion motifs, traced in trembling, slightly broken black ink monoline with uncoloured interiors so most of the subject emerges through the white ground, lit only by localized flat pastel patches spilling slightly past the outlines and occasional crisp white accent lines; hues follow the photo in a high-key, low-contrast, clean translucent pastel tone that feels light, bright and playful. Visual weight sits on a central symmetrical axis while small motifs subtly offset the balance, gathering the drawing and lettering into a small cluster in the middle of the lower half, with wide margins all around, nothing touching the edges, airy spacing between elements, far more empty space than drawing, and nothing decorative added to the blank areas. Directly above the subject along a gentle upward arch sits a short journal-jotting title drawn from a concrete object, action or place in the photo without sentimental lines; text may be in any language, with Chinese in simplified characters when used, written with the same black pen in loose, buoyant strokes responsive to the photo's mood, leaving a gentle, soothing childlike picture-book feel.
-- **Keywords:** Trembling broken black monoline · Uncoloured interiors, offset flat fills · High-key pastel spills · Small centred cluster, wide white space · Gently arched journal title
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
